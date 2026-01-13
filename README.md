@@ -51,6 +51,36 @@ bun run mcp
 
 ## MCP Installation
 
+### Claude Code (CLI)
+
+Add the MCP server using the `claude mcp add` command:
+
+```bash
+# Add with bun (recommended)
+claude mcp add placeholder-image -- bun run /path/to/mcp-image-placeholer/src/mcp.ts
+
+# Or with Docker
+claude mcp add placeholder-image -- docker run -i --rm placeholder-image-mcp
+```
+
+To enable file saving with Docker, mount a volume:
+
+```bash
+claude mcp add placeholder-image -- docker run -i --rm -v /your/output/dir:/output placeholder-image-mcp
+```
+
+Verify the server was added:
+
+```bash
+claude mcp list
+```
+
+Remove the server if needed:
+
+```bash
+claude mcp remove placeholder-image
+```
+
 ### Claude Desktop
 
 Add to `~/.config/claude/claude_desktop_config.json` (Linux) or `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS):
