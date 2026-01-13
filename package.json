@@ -1,0 +1,25 @@
+{
+  "name": "placeholder-image-mcp",
+  "version": "1.0.0",
+  "description": "Placeholder image generator with CLI and MCP server",
+  "module": "src/lib.ts",
+  "type": "module",
+  "bin": {
+    "placeholder": "./src/cli.ts"
+  },
+  "scripts": {
+    "start": "bun run src/cli.ts",
+    "mcp": "bun run src/mcp.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@napi-rs/canvas": "^0.1.88",
+    "commander": "^14.0.2"
+  }
+}
